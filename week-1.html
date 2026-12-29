@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
-<meta name="description" content="Week 1 of a practical motorcycle mechanics masterclass for the TVS Apache RTR 160 4V Special Edition. Learn motorcycle anatomy, controls, chassis, tyres and physics.">
+<meta name="description" content="A practical seven-day motorcycle mechanics course for the TVS Apache RTR 160 4V Special Edition, with a detailed Day 1 workshop and curated references.">
 <title>Week 1 — Motorcycle Mechanics Masterclass</title>
 <style>
 :root{--bg:#f4f6fa;--paper:#fff;--ink:#172033;--muted:#667085;--line:#e4e8ef;--navy:#101827;--navy2:#1b2940;--accent:#ef6b35;--accent2:#ffd9c9;--blue:#2463eb;--green:#16845b;--red:#b42318;--shadow:0 12px 35px rgba(16,24,39,.08);--radius:18px}
@@ -102,6 +102,7 @@ summary{cursor:pointer;font-weight:750}
 .footer{padding:28px 10px 45px;text-align:center;color:var(--muted);font-size:.85rem}
 .badge{display:inline-block;border-radius:99px;padding:3px 8px;font-size:.74rem;font-weight:800;background:#eef2f6;color:#475467}
 .badge.orange{background:#fff0e9;color:#b94b20}
+.resource-card .kicker{margin-bottom:5px}.resource-card p{margin:6px 0}.resource-card li{margin:8px 0}.resource-card a{font-weight:750}.reference-note{font-size:.86rem;color:var(--muted);margin-top:10px}
 hr{border:0;border-top:1px solid var(--line);margin:22px 0}
 @media(max-width:1050px){.shell{grid-template-columns:1fr;padding:16px}.sidebar{position:relative;top:auto;max-height:none;display:flex;overflow:auto;gap:4px;align-items:center;padding:10px}.sidebar .side-label,.sidebar .progress-wrap{display:none}.sidebar a{white-space:nowrap}.topmeta{display:none}}
 @media(max-width:700px){.topinner{padding:10px 14px}.topactions .btn{padding:7px 9px;font-size:.8rem}.hero{padding:27px 22px}.hero-grid{grid-template-columns:1fr 1fr}.section{padding:19px}.grid2,.grid3,.formgrid{grid-template-columns:1fr}.calculator{grid-template-columns:1fr}.calc-result{grid-column:auto}.dayhead{gap:11px}.daynum{flex-basis:42px;height:42px}.section-head{display:block}table{font-size:.85rem}th,td{padding:9px 8px}}
@@ -130,12 +131,13 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
     <a href="#day5"><span class="num">D5</span> Physics</a>
     <a href="#day6"><span class="num">D6</span> Tyres & final drive</a>
     <a href="#day7"><span class="num">D7</span> Assessment</a>
+    <a href="#references"><span class="num">R</span> Reference library</a>
     <a href="#quiz"><span class="num">Q</span> Quiz</a>
     <a href="#glossary"><span class="num">A–Z</span> Glossary</a>
     <div class="progress-wrap">
       <div class="progress-top"><span>Weekly progress</span><strong id="progressText">0%</strong></div>
       <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-      <div class="small" style="color:#aebbd0;margin-top:8px" id="taskCount">0 of 24 tasks complete</div>
+      <div class="small" style="color:#aebbd0;margin-top:8px" id="taskCount">0 of 47 tasks complete</div>
     </div>
   </nav>
 
@@ -182,9 +184,33 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
     </section>
 
     <section class="section day" id="day1">
-      <div class="dayhead"><div class="daynum">01</div><div><div class="kicker">Day 1 · Orientation</div><h2>Know your machine</h2><div class="daymeta">Suggested time: 60–75 minutes · Output: bike identity sheet + first system map</div></div></div>
-      <p class="lead">Before learning how a motorcycle works, establish exactly which motorcycle you are studying and see it as a set of connected systems.</p>
-      <h3>1. The seven major systems</h3>
+      <div class="dayhead"><div class="daynum">01</div><div><div class="kicker">Day 1 · Orientation workshop</div><h2>Know your machine</h2><div class="daymeta">Suggested time: 75–90 minutes · Output: private bike passport + photo baseline + first system map</div></div></div>
+      <p class="lead">Before learning how a motorcycle works, establish exactly which motorcycle you are studying. Today is a structured orientation: identify the machine from reliable records, learn the seven big systems, photograph what is visible, and create a list of facts that still need verification.</p>
+      <div class="callout good"><strong>Today's finish line:</strong> You should be able to say which Apache you own, identify the correct TVS manual family, point to the major systems, trace the broad engine-to-rear-wheel path, and separate verified facts from assumptions.</div>
+      <h3>Day 1 session plan</h3>
+      <div class="grid2">
+        <article class="info-card"><h3>1 · Establish identity <span class="muted">15–20 min</span></h3><p>Compare your RC, invoice/service booklet and the bike itself. Record the model, variant, manufacturing information and odometer without guessing.</p></article>
+        <article class="info-card"><h3>2 · Select the manual <span class="muted">10–15 min</span></h3><p>Open TVS's official manual library. Match the Apache RTR 160 4V entry to the cluster and hardware configuration that your bike actually has.</p></article>
+        <article class="info-card"><h3>3 · Walk-around photos <span class="muted">20 min</span></h3><p>Photograph both sides, front, rear, cockpit, tyres, brakes, suspension and visible final drive. Engine off, cool and stable.</p></article>
+        <article class="info-card"><h3>4 · Build the system map <span class="muted">20–30 min</span></h3><p>Learn the seven systems, trace the power path at a high level, fill the private fact sheet and list unanswered questions.</p></article>
+      </div>
+
+      <h3>1. Identify the exact motorcycle</h3>
+      <p>Names that sound similar are not enough to choose a service procedure. Start with the model name, then narrow it down to the actual variant and equipment.</p>
+      <table><thead><tr><th>Identity detail</th><th>What it means</th><th>Where to verify</th></tr></thead><tbody>
+        <tr><td><strong>Make + model</strong></td><td>TVS is the manufacturer; Apache RTR 160 4V is the model family.</td><td>RC, invoice, insurance record and the identification plate/manual.</td></tr>
+        <tr><td><strong>Variant / hardware</strong></td><td>Equipment can differ, for example brake/ABS configuration, front fork type and instrument cluster.</td><td>Invoice or dealer record, visible hardware and the matching TVS manual.</td></tr>
+        <tr><td><strong>Edition / colour</strong></td><td>“Special Edition” may describe a trim or styling package. It does not, by itself, prove every mechanical specification.</td><td>Original invoice, brochure for the sale period and dealer record.</td></tr>
+        <tr><td><strong>Manufacturing date / model year</strong></td><td>Production timing, model-year naming and first registration date are different facts.</td><td>Vehicle documents and confirmation from TVS/dealer where the record is unclear.</td></tr>
+        <tr><td><strong>Odometer</strong></td><td>The distance shown on the instrument cluster at the start of this course.</td><td>Read the cluster with the motorcycle parked safely; record the unit as km.</td></tr>
+      </tbody></table>
+      <div class="callout warn"><strong>Do not guess the year from the registration year or decals.</strong> Do not assume every RTR 160 4V manual applies to every edition. TVS lists different manuals for connected and non-connected clusters, ride-mode versions, USD and TFT configurations. Use the official library and match the actual motorcycle. If unsure, ask an authorised TVS dealer to identify the correct manual using your frame number privately.</div>
+      <p><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">Open TVS's official User Manual library ↗</a> and choose <strong>Apache RTR 160 4V</strong> — not the RTR 160 2V. Match the exact cluster and hardware variant shown for your bike.</p>
+      <h4>Frame number and engine number</h4>
+      <p>These are unique identifiers used to distinguish your motorcycle from another bike of the same model and help the dealer identify parts or service information. The correct manual's “Know your vehicle” or “Vehicle identification number” section shows the locations for that edition. One TVS RTR 160 4V manual, for example, illustrates the frame number at the steering-head area and the engine serial on the crankcase; confirm the locations against your own manual because editions can change.</p>
+      <div class="callout warn"><strong>Privacy:</strong> Do not enter your full frame/chassis number, engine number, registration number, address or insurance details into this page or a public GitHub issue. Compare the numbers with your documents privately and keep only a note such as “matched” in your study log.</div>
+
+      <h3>2. The seven major systems</h3>
       <div class="diagram">
         <svg viewBox="0 0 900 350" role="img" aria-label="Seven motorcycle systems connected around the motorcycle">
           <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#ef6b35"/></marker></defs>
@@ -212,27 +238,68 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
         <tr><td><strong>Suspension + tyres</strong></td><td>Manage road contact and absorb surface irregularities.</td><td>The interface with the road.</td></tr>
         <tr><td><strong>Brakes</strong></td><td>Convert vehicle motion into heat to slow the wheels.</td><td>The controlled stopping system.</td></tr>
       </tbody></table>
-      <h3>2. Create your bike identity sheet</h3>
-      <p>Fill in what you know. Leave uncertain values blank; verify them later from the manual or vehicle label. This information is saved only in this browser on this device.</p>
+      <h3>3. Create your private bike passport</h3>
+      <p>Fill in what you can verify today. Leave uncertain fields blank and record the question rather than making up a value. Entries are saved in local storage in this browser on this device; they are not sent to GitHub.</p>
       <div class="formgrid">
-        <div class="field"><label for="modelYear">Model / manufacturing year</label><input id="modelYear" data-save placeholder="e.g. 2022 (verify exact year)"></div>
-        <div class="field"><label for="odo">Current odometer (km)</label><input id="odo" data-save placeholder="e.g. 18,500"></div>
-        <div class="field"><label for="manual">Owner's manual source / edition</label><input id="manual" data-save placeholder="PDF title, booklet or URL"></div>
+        <div class="field"><label for="modelYear">Model year / year stated in your documents</label><input id="modelYear" data-save placeholder="Record the document wording; do not infer"></div>
+        <div class="field"><label for="variant">Variant / edition</label><input id="variant" data-save placeholder="e.g. Special Edition; verify hardware variant"></div>
+        <div class="field"><label for="manufactureDate">Manufacturing month / year</label><input id="manufactureDate" data-save placeholder="From RC / invoice / TVS confirmation"></div>
+        <div class="field"><label for="odo">Current odometer (km)</label><input id="odo" data-save placeholder="Read from the parked motorcycle"></div>
+        <div class="field"><label for="manual">Owner's manual title / revision</label><input id="manual" data-save placeholder="Exact title and revision/date, if shown"></div>
+        <div class="field"><label for="cluster">Instrument cluster</label><input id="cluster" data-save placeholder="Analogue / digital / connected / TFT / unsure"></div>
+        <div class="field"><label for="suspension">Visible front fork / rear shock</label><input id="suspension" data-save placeholder="Conventional / USD / mono-shock / verify"></div>
+        <div class="field"><label for="brakes">Brake and ABS configuration</label><input id="brakes" data-save placeholder="Front/rear brake type; ABS channel count only if verified"></div>
+        <div class="field"><label for="tyres">Tyre brand, model and size</label><input id="tyres" data-save placeholder="Read the sidewall; record pressure source separately"></div>
+        <div class="field"><label for="oil">Engine oil specification source</label><input id="oil" data-save placeholder="Manual page/revision; leave the grade blank until verified"></div>
         <div class="field"><label for="lastService">Last known service</label><input id="lastService" data-save placeholder="Date + odometer, if known"></div>
-        <div class="field"><label for="tyres">Tyre sizes / pressure source</label><input id="tyres" data-save placeholder="Copy from tyre/manual label"></div>
-        <div class="field"><label for="oil">Engine oil specification source</label><input id="oil" data-save placeholder="Exact manual specification"></div>
-        <div class="field"><label for="brakes">Brake / ABS configuration</label><input id="brakes" data-save placeholder="Verify exact variant"></div>
+        <div class="field"><label for="serviceRecords">Service history available</label><input id="serviceRecords" data-save placeholder="Invoices / booklet / digital history / unknown"></div>
         <div class="field"><label for="knownIssues">Known symptoms / modifications</label><input id="knownIssues" data-save placeholder="Write 'none known' if applicable"></div>
+        <div class="field"><label for="registrationDate">First registration date</label><input id="registrationDate" data-save placeholder="From RC; not the same as build date"></div>
+        <div class="field"><label for="unknownSpecs">Facts still to verify</label><textarea id="unknownSpecs" data-save placeholder="e.g. exact manual revision, cold tyre pressure, chain slack, oil grade, service interval"></textarea></div>
       </div>
-      <div class="callout warn"><strong>Important:</strong> Do not publish your registration number, VIN/chassis number, address or other personal identifiers in a public learning repository.</div>
-      <h3>3. Day 1 task checklist</h3>
+      <h3>4. Make a safe photo baseline</h3>
+      <ol class="clean">
+        <li>Park on firm, level ground. Switch the ignition off, let the engine and exhaust cool fully, and make sure the motorcycle is stable before walking around it.</li>
+        <li>Take wide photographs from the left, right, front and rear, plus a clear cockpit/odometer photograph.</li>
+        <li>Take close-ups of the instrument cluster, front and rear brakes, both tyre sidewalls, front forks, rear suspension and the visible chain/sprockets if your motorcycle is chain-driven.</li>
+        <li>Photograph labels or markings only when they are easily visible. Do not crawl under the bike, remove panels, loosen fasteners, rotate a wheel or touch a hot exhaust to get a better photograph.</li>
+        <li>Keep the originals in a private album. Before sharing a photo publicly, hide registration plates and any identifying serial numbers.</li>
+      </ol>
+      <p><strong>What to observe:</strong> record visible condition and what is fitted. Do not diagnose a mechanical fault from a photograph, and do not adjust anything during this orientation lesson.</p>
+      <h3>5. Trace the machine at a high level</h3>
+      <p>Think of the motorcycle in four layers: energy is produced, power is delivered, the rider controls the machine, and tyres transmit forces to the road.</p>
+      <div class="flow">
+        <div class="node">Engine<br><small>makes torque</small></div><div class="arrow">→</div>
+        <div class="node">Clutch<br><small>connects / disconnects</small></div><div class="arrow">→</div>
+        <div class="node">Gearbox<br><small>changes ratio</small></div><div class="arrow">→</div>
+        <div class="node">Final drive<br><small>chain / belt / shaft</small></div><div class="arrow">→</div>
+        <div class="node">Driven wheel<br><small>turns tyre</small></div>
+      </div>
+      <p>For a chain-driven motorcycle, the final-drive path is <strong>gearbox output → front sprocket → drive chain → rear sprocket → rear wheel → tyre/road</strong>. This is a functional map, not a claim that every item is a separate external assembly. Your engine and transmission may share a casing.</p>
+      <table><thead><tr><th>Input / function</th><th>High-level path</th><th>What you will study later</th></tr></thead><tbody>
+        <tr><td>Acceleration</td><td>Throttle input → engine power → transmission → final drive → driven tyre.</td><td>Throttle body, fuel injection, combustion, clutch, gears and chain.</td></tr>
+        <tr><td>Front braking</td><td>Hand lever → hydraulic pressure → caliper/pads → disc, if disc-equipped.</td><td>Master cylinder, brake fluid, caliper, pads and ABS where fitted.</td></tr>
+        <tr><td>Rear braking</td><td>Foot pedal → rear brake mechanism → wheel braking torque.</td><td>Disc or drum hardware and its operating mechanism, as fitted.</td></tr>
+        <tr><td>Steering / road contact</td><td>Handlebar → steering assembly/fork → front tyre; suspension lets wheels follow the road.</td><td>Steering head, fork, swingarm, shock, tyre and contact patch.</td></tr>
+      </tbody></table>
+      <div class="callout"><strong>Remember:</strong> the diagram describes functions. The exact parts, labels, control layout and features on your bike must be checked against its own manual.</div>
+      <h3>6. Day 1 task checklist</h3>
       <div class="checklist" data-group="day1">
-        <label class="checkrow"><input type="checkbox" data-task><span>Locate the exact owner's manual for my model year and variant.</span></label>
-        <label class="checkrow"><input type="checkbox" data-task><span>Record the model year and current odometer reading.</span></label>
-        <label class="checkrow"><input type="checkbox" data-task><span>Take left, right, front, rear and cockpit photos for my private notes.</span></label>
-        <label class="checkrow"><input type="checkbox" data-task><span>Name the seven major systems without looking at the table.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Find the matching TVS Apache RTR 160 4V manual and record its exact title/revision.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Record model/variant, manufacturing details and odometer from reliable records; leave unknowns blank.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Take a private photo baseline from both sides, front, rear and cockpit, plus visible component close-ups.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Explain the seven systems and draw the engine-to-rear-wheel path without looking at the page.</span></label>
       </div>
-      <details><summary>Knowledge check: why verify the model year?</summary><p>Parts, controls, brake/ABS configuration, cooling arrangements, specifications and service procedures can vary. A value from a similar-looking motorcycle may be wrong for yours.</p></details>
+      <h3>7. Day 1 reference pack</h3>
+      <div class="grid2">
+        <article class="info-card resource-card"><div class="kicker">Manufacturer · start here</div><h3>TVS official User Manual library</h3><p>Choose Apache RTR 160 4V, then match the cluster and hardware configuration. Use the matching manual for every bike-specific specification and maintenance procedure.</p><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">Open TVS User Manuals ↗</a></article>
+        <article class="info-card resource-card"><div class="kicker">Video · visual orientation</div><h3>Motorcycle Parts Explained for Beginners — RevZilla</h3><p>A beginner walk-around covering frame, engine, exhaust, wheels, suspension, handlebar controls, instruments, lights, seat and foot controls. Watch once, then find those items on your own motorcycle.</p><a href="https://www.youtube.com/watch?v=DrLjcwrfCNU" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></article>
+        <article class="info-card resource-card"><div class="kicker">Reading · identity terminology</div><h3>How to find a bike's VIN, chassis and engine number — HDFC ERGO</h3><p>A secondary explainer for the difference between vehicle/frame identification and engine identification. Treat the TVS manual and TVS/dealer confirmation as the authority for your bike's exact number locations.</p><a href="https://www.hdfcergo.com/blogs/two-wheeler-insurance/how-to-find-the-vin-chassis-number-and-engine-number-of-your-bike" target="_blank" rel="noopener noreferrer">Read the identification guide ↗</a></article>
+        <article class="info-card resource-card"><div class="kicker">Manufacturer · current model reference</div><h3>TVS Apache RTR 160 4V product page</h3><p>Useful for learning TVS terminology and seeing the current product family's listed features. It is not a substitute for the manual of an older Special Edition or a different variant.</p><a href="https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v" target="_blank" rel="noopener noreferrer">Open TVS product page ↗</a></article>
+      </div>
+      <details><summary>Knowledge check 1: why verify the model year and variant?</summary><p>Parts, instrument clusters, controls, brake/ABS configuration, suspension hardware, specifications and service procedures can differ. A value from a similar-looking motorcycle may be wrong for yours.</p></details>
+      <details><summary>Knowledge check 2: are registration year and manufacturing year the same?</summary><p>Not necessarily. A motorcycle can be manufactured in one period and registered later. Record what each document actually says; do not use the registration date as a shortcut for the build date.</p></details>
+      <details><summary>Knowledge check 3: can the maximum pressure printed on the tyre sidewall be used as your normal road pressure?</summary><p>No. The sidewall marking is not the bike's recommended operating pressure. Use the cold-pressure recommendation in the correct owner's manual or vehicle label. Michelin also stresses checking tyres cold and following the vehicle manufacturer's recommendation.</p></details>
     </section>
 
     <section class="section day" id="day2">
@@ -492,6 +559,74 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
         <button class="btn" type="button" id="clearQuiz">Clear answers</button>
       </form>
       <div class="score" id="quizScore" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="references">
+      <div class="section-head"><div><div class="kicker">Curated learning shelf</div><h2>Week 1 reference library</h2><p class="lead">A short, topic-matched set of videos and articles. Use them to understand the concept, then return to the lesson and apply it to your bike. Links were checked while building this course on 29 December 2026.</p></div><span class="badge orange">Videos + articles</span></div>
+      <div class="callout warn"><strong>Source hierarchy:</strong> use TVS's exact owner's manual for your bike's specifications, service intervals, adjustment values and procedures. Use the videos/articles below to understand general mechanical principles. Never copy another motorcycle's tyre pressure, chain slack, torque figure, fluid grade or service interval.</div>
+      <div class="grid2">
+        <article class="info-card resource-card">
+          <div class="kicker">Day 1 · Identity + overview</div><h3>Know your machine</h3>
+          <p>Start with the manufacturer manual, then get a visual overview of the major components. Keep identification numbers private.</p>
+          <ul class="clean">
+            <li><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">TVS official User Manual library</a> — select the exact Apache RTR 160 4V manual.</li>
+            <li><a href="https://www.youtube.com/watch?v=DrLjcwrfCNU" target="_blank" rel="noopener noreferrer">RevZilla: Motorcycle Parts Explained for Beginners</a> — a guided motorcycle walk-around.</li>
+            <li><a href="https://www.hdfcergo.com/blogs/two-wheeler-insurance/how-to-find-the-vin-chassis-number-and-engine-number-of-your-bike" target="_blank" rel="noopener noreferrer">HDFC ERGO: VIN, chassis and engine numbers</a> — terminology; verify exact locations with TVS.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 2 · External anatomy</div><h3>Learn the parts you can see</h3>
+          <p>Use the “Know your vehicle” and “Location of parts” diagrams in the matching TVS manual while watching the walk-around.</p>
+          <ul class="clean">
+            <li><a href="https://www.youtube.com/watch?v=DrLjcwrfCNU" target="_blank" rel="noopener noreferrer">RevZilla: Motorcycle Parts Explained for Beginners</a> — frame, engine, exhaust, wheels, lights and foot controls.</li>
+            <li><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">TVS manual library</a> — look for “Know your TVS Apache RTR 160 4V” and parts-location diagrams.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 3 · Rider controls</div><h3>Understand your inputs</h3>
+          <p>Watch the control walkthrough with the engine off. Identify which hand/foot input operates each control on your own bike.</p>
+          <ul class="clean">
+            <li><a href="https://www.youtube.com/watch?v=8dZTZQOghEg" target="_blank" rel="noopener noreferrer">RevZilla: Riding a Motorcycle is Easy!</a> — front/rear brakes, clutch, throttle, shift lever, ignition and starter.</li>
+            <li><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">TVS manual library</a> — verify the actual switchgear and control layout for your cluster/variant.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 4 · Chassis + suspension</div><h3>Frame, fork, swingarm and shock</h3>
+          <p>Learn the vocabulary before inspecting the visible fork and rear suspension. Do not adjust suspension settings as part of this lesson.</p>
+          <ul class="clean">
+            <li><a href="https://www.revzilla.com/common-tread/motorcycle-suspension-vocabulary-explained" target="_blank" rel="noopener noreferrer">RevZilla: Motorcycle suspension vocabulary explained</a> — spring rate, preload, sag and damping.</li>
+            <li><a href="https://www.revzilla.com/common-tread/how-things-work-compression-rebound-explained" target="_blank" rel="noopener noreferrer">RevZilla: Compression and rebound damping</a> — what happens when a wheel hits a bump.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 5 · Motion physics</div><h3>Torque, power and acceleration</h3>
+          <p>Use these examples to connect force, lever arm and rotation to what an engine does. The lesson's calculator is for learning, not for predicting road performance.</p>
+          <ul class="clean">
+            <li><a href="https://www.revzilla.com/common-tread/motorcycle-horsepower-vs-torque" target="_blank" rel="noopener noreferrer">RevZilla: Motorcycle horsepower vs torque</a> — torque as a turning effect and power as the rate of doing work.</li>
+            <li><a href="https://www.revzilla.com/common-tread/thor-versus-his-hammer-stop-comparing-horsepower-and-torque" target="_blank" rel="noopener noreferrer">RevZilla: Stop comparing horsepower and torque</a> — how torque, RPM and power relate.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 6 · Tyres + final drive</div><h3>Road contact, chain and sprockets</h3>
+          <p>Study the mechanism and inspection concepts. For any numerical setting, use only the matching TVS manual and swingarm label if present.</p>
+          <ul class="clean">
+            <li><a href="https://www.michelin.in/motorbike/advice-motorbike/tyre-care/motorcycle-tyre-pressure-guide" target="_blank" rel="noopener noreferrer">Michelin India: Motorcycle tyre pressure guide</a> — cold checks and why the vehicle manufacturer's pressure is the reference.</li>
+            <li><a href="https://www.michelin.in/motorbike/advice-motorbike/choose-tyres/choose-tyres-for-motorcycle" target="_blank" rel="noopener noreferrer">Michelin: How to choose motorcycle tyres</a> — radial and bias construction.</li>
+            <li><a href="https://www.tvsmotor.com/media/blog/types-of-motorcycle-chains" target="_blank" rel="noopener noreferrer">TVS: Types of motorcycle chains</a> — roller chain and O/X-ring basics.</li>
+            <li><a href="https://www.tvsmotor.com/media/blog/how-sprocketing-affects-the-performance-of-your-motorcycle" target="_blank" rel="noopener noreferrer">TVS: How sprocketing affects performance</a> — final-drive ratio.</li>
+            <li><a href="https://www.youtube.com/watch?v=RA6OPG_cFms" target="_blank" rel="noopener noreferrer">Motorcyclist / MC Garage: How to check and adjust a motorcycle chain</a> — watch for the mechanism only; do not copy its measurement value or adjustment steps onto your Apache.</li>
+          </ul>
+        </article>
+        <article class="info-card resource-card">
+          <div class="kicker">Day 7 · Practical review</div><h3>Pre-ride inspection framework</h3>
+          <p>Use this as a structured memory aid for tyres/wheels, controls, lights/electrics, oil/fluids, chassis and stands. It is a US safety-organisation resource, not Indian traffic law.</p>
+          <ul class="clean">
+            <li><a href="https://msf-usa.org/documents/library/t-clocs-pre-ride-inspection-checklist/" target="_blank" rel="noopener noreferrer">Motorcycle Safety Foundation: T-CLOCS checklist</a> — an organised walk-around inspection framework.</li>
+            <li><a href="https://www.tvsmotor.com/our-service/user-manual" target="_blank" rel="noopener noreferrer">TVS manual library</a> — follow the correct manual for actual checks, intervals and specifications.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="callout good"><strong>Recommended study rhythm:</strong> read the lesson first, watch one video with a notebook, write down three things you learned, then find those components on your parked motorcycle. Do not turn an educational video into a repair instruction unless the procedure matches your exact manual and skill level.</div>
     </section>
 
     <section class="section" id="glossary">
