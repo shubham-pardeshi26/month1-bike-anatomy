@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Week 1 of a practical motorcycle mechanics masterclass for the TVS Apache RTR 160 4V Special Edition. Learn motorcycle anatomy, controls, chassis, tyres and physics.">
+<title>Week 1 — Motorcycle Mechanics Masterclass</title>
+<style>
+:root{--bg:#f4f6fa;--paper:#fff;--ink:#172033;--muted:#667085;--line:#e4e8ef;--navy:#101827;--navy2:#1b2940;--accent:#ef6b35;--accent2:#ffd9c9;--blue:#2463eb;--green:#16845b;--red:#b42318;--shadow:0 12px 35px rgba(16,24,39,.08);--radius:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(16,24,39,.96);color:#fff;backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.1)}
+.topinner{max-width:1440px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:18px}
+.brand{font-weight:800;letter-spacing:.02em;white-space:nowrap}.brand span{color:#ff9b70}
+.topmeta{color:#c4ccda;font-size:.88rem;flex:1}
+.topactions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:9px 13px;font-weight:650;font-size:.9rem}
+.btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#24130d}
+.btn.dark{background:var(--navy2);border-color:#43516a;color:#fff}
+.shell{max-width:1440px;margin:auto;display:grid;grid-template-columns:255px minmax(0,1fr);gap:26px;padding:24px}
+.sidebar{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;background:var(--navy);color:#fff;border-radius:16px;padding:18px}
+.side-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#9eabc0;font-weight:800;margin:18px 8px 8px}
+.sidebar a{display:flex;gap:10px;align-items:center;padding:9px 10px;color:#d8dfeb;border-radius:9px;font-size:.9rem}
+.sidebar a:hover,.sidebar a.active{background:#293851;color:#fff;text-decoration:none}
+.sidebar a .num{font-size:.72rem;color:#ffad8b;min-width:22px;font-weight:800}
+.progress-wrap{padding:12px;background:#1b2940;border-radius:12px;margin-top:10px}
+.progress-top{display:flex;justify-content:space-between;color:#d8dfeb;font-size:.82rem}
+.progress-track{height:7px;background:#39465c;border-radius:20px;margin-top:9px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#ef6b35,#ffb18d);transition:width .25s}
+main{min-width:0}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#101827 0%,#1b3554 72%,#34506b 100%);color:#fff;border-radius:24px;padding:42px;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-80px;top:-125px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.eyebrow{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:#ffb18d;font-weight:850}
+.hero h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.05;max-width:780px;margin:14px 0}
+.hero p{max-width:760px;color:#d8e1ed;font-size:1.08rem}
+.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);border-radius:99px;padding:6px 11px;font-size:.8rem;color:#eef3fa}
+.hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:700px;margin-top:28px}
+.hero-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:13px;padding:13px}
+.hero-stat strong{display:block;font-size:1.35rem}.hero-stat small{color:#c5d1df}
+.notice{margin:20px 0;padding:16px 18px;border:1px solid #f2d2a3;border-left:5px solid #dc8a23;background:#fff8eb;border-radius:12px;color:#6b4616}
+.notice strong{color:#57370e}
+.section{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 5px 18px rgba(16,24,39,.035)}
+.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.kicker{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);font-weight:850}
+h2{font-size:1.7rem;line-height:1.2;margin:5px 0 8px}h3{font-size:1.16rem;margin:22px 0 8px}h4{font-size:1rem;margin:16px 0 5px}
+.lead{font-size:1.05rem;color:#475467;max-width:900px}
+.muted{color:var(--muted)}.small{font-size:.88rem}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.info-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+.info-card h3,.info-card h4{margin-top:0}
+.iconbox{width:34px;height:34px;display:grid;place-items:center;background:#fff0e9;color:#b94b20;border-radius:10px;font-weight:900;margin-bottom:10px}
+.day{scroll-margin-top:90px}
+.dayhead{display:flex;gap:16px;align-items:flex-start}
+.daynum{flex:0 0 52px;height:52px;border-radius:14px;background:#fff0e9;color:#b94b20;display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+.dayhead h2{margin:0 0 7px}
+.daymeta{font-size:.85rem;color:var(--muted)}
+.callout{padding:14px 16px;border-radius:12px;background:#f1f5ff;border:1px solid #d9e4ff;margin:16px 0}
+.callout.warn{background:#fff6ed;border-color:#f5d6bd}
+.callout.good{background:#ecfdf3;border-color:#c7ead5}
+ul.clean{padding-left:20px;margin:8px 0}ul.clean li{margin:5px 0}
+.diagram{background:#f7f9fc;border:1px solid var(--line);border-radius:15px;padding:15px;margin:16px 0;overflow:hidden}
+.diagram svg{width:100%;height:auto;display:block;max-height:320px}
+.caption{font-size:.8rem;color:var(--muted);margin-top:7px}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:16px 0}
+.flow .node{flex:1;min-width:115px;padding:12px 10px;border:1px solid #d9e0eb;background:#f8fafc;border-radius:11px;text-align:center;font-size:.88rem;font-weight:700}
+.flow .arrow{align-self:center;color:var(--accent);font-weight:900}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.93rem}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f7f9fc;color:#344054;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.field label{display:block;font-size:.83rem;font-weight:750;margin-bottom:5px}
+.field input,.field textarea,.field select{width:100%;border:1px solid #cfd6e1;border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink)}
+.field textarea{min-height:85px;resize:vertical}
+.checklist{display:grid;gap:9px;margin:14px 0}
+.checkrow{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.checkrow input{margin-top:5px;accent-color:var(--green);width:17px;height:17px}
+.checkrow.done{background:#f0faf5;border-color:#c7ead5}
+.checkrow.done span{text-decoration:line-through;color:#667085}
+details{border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:750}
+.quiz-q{padding:17px 0;border-bottom:1px solid var(--line)}
+.quiz-q:last-child{border-bottom:0}
+.quiz-q p{font-weight:750;margin:0 0 10px}
+.option{display:flex;gap:9px;align-items:flex-start;margin:7px 0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;cursor:pointer}
+.option:hover{background:#f8fafc}
+.option input{margin-top:5px;accent-color:var(--blue)}
+.feedback{font-size:.88rem;margin-top:7px;color:var(--muted)}
+.feedback.correct{color:var(--green);font-weight:700}.feedback.incorrect{color:var(--red);font-weight:700}
+.score{padding:16px;background:#f1f5ff;border-radius:12px;margin-top:16px;display:none}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#101827;color:#fff;border-radius:10px;padding:12px 14px;display:inline-block;margin:6px 0}
+.calculator{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end;background:#f8fafc;border:1px solid var(--line);padding:16px;border-radius:13px;margin:14px 0}
+.calc-result{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px;font-weight:750}
+.footer{padding:28px 10px 45px;text-align:center;color:var(--muted);font-size:.85rem}
+.badge{display:inline-block;border-radius:99px;padding:3px 8px;font-size:.74rem;font-weight:800;background:#eef2f6;color:#475467}
+.badge.orange{background:#fff0e9;color:#b94b20}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+@media(max-width:1050px){.shell{grid-template-columns:1fr;padding:16px}.sidebar{position:relative;top:auto;max-height:none;display:flex;overflow:auto;gap:4px;align-items:center;padding:10px}.sidebar .side-label,.sidebar .progress-wrap{display:none}.sidebar a{white-space:nowrap}.topmeta{display:none}}
+@media(max-width:700px){.topinner{padding:10px 14px}.topactions .btn{padding:7px 9px;font-size:.8rem}.hero{padding:27px 22px}.hero-grid{grid-template-columns:1fr 1fr}.section{padding:19px}.grid2,.grid3,.formgrid{grid-template-columns:1fr}.calculator{grid-template-columns:1fr}.calc-result{grid-column:auto}.dayhead{gap:11px}.daynum{flex-basis:42px;height:42px}.section-head{display:block}table{font-size:.85rem}th,td{padding:9px 8px}}
+@media print{.topbar,.sidebar,.topactions,.no-print{display:none!important}.shell{display:block;padding:0;max-width:none}.hero,.section{box-shadow:none;break-inside:avoid}.hero{background:#fff;color:#111;border:2px solid #222}.hero p,.hero .pill,.hero-stat small{color:#333}.hero-stat{border-color:#ccc}.section{border:1px solid #aaa;break-inside:auto}body{background:#fff;font-size:11pt}.day{break-before:page}.footer{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topinner">
+    <div class="brand">WRENCH<span>WISE</span></div>
+    <div class="topmeta">Motorcycle Mechanics Masterclass · Month 1 · Week 1</div>
+    <div class="topactions">
+      <button class="btn dark" id="printBtn" type="button">Print / Save PDF</button>
+      <button class="btn primary" id="resetBtn" type="button">Reset progress</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <nav class="sidebar" aria-label="Course navigation">
+    <div class="side-label">Week 1 guide</div>
+    <a href="#overview" class="active"><span class="num">01</span> Overview</a>
+    <a href="#day1"><span class="num">D1</span> Know your bike</a>
+    <a href="#day2"><span class="num">D2</span> Anatomy</a>
+    <a href="#day3"><span class="num">D3</span> Controls</a>
+    <a href="#day4"><span class="num">D4</span> Chassis & tyres</a>
+    <a href="#day5"><span class="num">D5</span> Physics</a>
+    <a href="#day6"><span class="num">D6</span> Tyres & final drive</a>
+    <a href="#day7"><span class="num">D7</span> Assessment</a>
+    <a href="#quiz"><span class="num">Q</span> Quiz</a>
+    <a href="#glossary"><span class="num">A–Z</span> Glossary</a>
+    <div class="progress-wrap">
+      <div class="progress-top"><span>Weekly progress</span><strong id="progressText">0%</strong></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="small" style="color:#aebbd0;margin-top:8px" id="taskCount">0 of 24 tasks complete</div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="eyebrow">Four-week practical learning path · Week 01</div>
+      <h1>Meet your motorcycle.<br>Understand the machine.</h1>
+      <p>A hands-on foundation in motorcycle anatomy, rider controls, chassis, tyres and the physics that makes a motorcycle move. Built around the TVS Apache RTR 160 4V Special Edition.</p>
+      <div class="hero-tags">
+        <span class="pill">7 daily lessons</span><span class="pill">8–10 hours suggested</span><span class="pill">Beginner friendly</span><span class="pill">Practical tasks + quiz</span>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-stat"><strong>7</strong><small>connected systems to map</small></div>
+        <div class="hero-stat"><strong>25+</strong><small>components to identify</small></div>
+        <div class="hero-stat"><strong>80%</strong><small>target quiz score</small></div>
+      </div>
+    </section>
+
+    <div class="notice"><strong>Bike-specific accuracy:</strong> Your exact model year and odometer reading have not yet been confirmed. This guide teaches the mechanical principles, but tyre pressures, chain slack, oil specification, service intervals, brake/ABS configuration and other exact values must come from the owner's manual for your particular year and variant. Do not guess them.</div>
+
+    <section class="section">
+      <div class="section-head"><div><div class="kicker">The mission</div><h2>What you should be able to do by Day 7</h2><p class="lead">The goal is not to memorise a parts catalogue. It is to understand how components depend on one another.</p></div><span class="badge orange">Week 1 outcome</span></div>
+      <div class="grid3">
+        <article class="info-card"><div class="iconbox">01</div><h3>Recognise</h3><p>Identify the major external components and locate the main systems on your own motorcycle.</p></article>
+        <article class="info-card"><div class="iconbox">02</div><h3>Explain</h3><p>Describe what each component does, what it connects to and why it matters.</p></article>
+        <article class="info-card"><div class="iconbox">03</div><h3>Reason</h3><p>Use basic physics to explain acceleration, turning, braking, traction and load transfer.</p></article>
+      </div>
+      <h3>Seven-day roadmap</h3>
+      <div class="flow">
+        <div class="node">D1<br><small>Machine map</small></div><div class="arrow">→</div>
+        <div class="node">D2<br><small>Anatomy</small></div><div class="arrow">→</div>
+        <div class="node">D3<br><small>Controls</small></div><div class="arrow">→</div>
+        <div class="node">D4<br><small>Chassis</small></div>
+      </div>
+      <div class="flow">
+        <div class="node">D5<br><small>Physics</small></div><div class="arrow">→</div>
+        <div class="node">D6<br><small>Tyres + drive</small></div><div class="arrow">→</div>
+        <div class="node">D7<br><small>Assessment</small></div>
+      </div>
+      <h3>How to study each component</h3>
+      <ol class="clean">
+        <li>Locate it and learn its correct name.</li><li>Explain the job it performs.</li><li>Trace what moves, flows or transfers through it.</li><li>Understand the physics involved.</li><li>Identify what it interacts with.</li><li>Learn normal behaviour and common warning signs.</li><li>Choose a safe observation before assuming a fault.</li>
+      </ol>
+    </section>
+
+    <section class="section day" id="day1">
+      <div class="dayhead"><div class="daynum">01</div><div><div class="kicker">Day 1 · Orientation</div><h2>Know your machine</h2><div class="daymeta">Suggested time: 60–75 minutes · Output: bike identity sheet + first system map</div></div></div>
+      <p class="lead">Before learning how a motorcycle works, establish exactly which motorcycle you are studying and see it as a set of connected systems.</p>
+      <h3>1. The seven major systems</h3>
+      <div class="diagram">
+        <svg viewBox="0 0 900 350" role="img" aria-label="Seven motorcycle systems connected around the motorcycle">
+          <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#ef6b35"/></marker></defs>
+          <rect x="340" y="116" width="220" height="110" rx="18" fill="#172a45"/>
+          <text x="450" y="158" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">MOTORCYCLE</text><text x="450" y="188" text-anchor="middle" fill="#d9e5f3" font-size="14">A connected machine</text>
+          <g font-size="15" font-weight="700" text-anchor="middle">
+            <rect x="25" y="28" width="190" height="66" rx="12" fill="#fff0e9" stroke="#efb08e"/><text x="120" y="56" fill="#8c3d1c">Engine</text><text x="120" y="76" fill="#8c3d1c" font-size="12">Makes rotation</text>
+            <rect x="355" y="18" width="190" height="66" rx="12" fill="#edf3ff" stroke="#b8cbfa"/><text x="450" y="46" fill="#244d9c">Transmission</text><text x="450" y="66" fill="#244d9c" font-size="12">Transfers torque</text>
+            <rect x="685" y="28" width="190" height="66" rx="12" fill="#ecfdf3" stroke="#a8dfc0"/><text x="780" y="56" fill="#176b49">Fuel + air</text><text x="780" y="76" fill="#176b49" font-size="12">Feeds combustion</text>
+            <rect x="25" y="252" width="190" height="66" rx="12" fill="#f2efff" stroke="#d1c8fa"/><text x="120" y="280" fill="#5942a0">Electrical</text><text x="120" y="300" fill="#5942a0" font-size="12">Starts + controls</text>
+            <rect x="355" y="266" width="190" height="66" rx="12" fill="#fff7e8" stroke="#efd29c"/><text x="450" y="294" fill="#805a16">Chassis</text><text x="450" y="314" fill="#805a16" font-size="12">Supports loads</text>
+            <rect x="685" y="252" width="190" height="66" rx="12" fill="#eaf7fb" stroke="#b4e0eb"/><text x="780" y="280" fill="#17637a">Suspension + tyres</text><text x="780" y="300" fill="#17637a" font-size="12">Road contact</text>
+          </g>
+          <g stroke="#ef6b35" stroke-width="2.5" fill="none" marker-end="url(#arr)"><path d="M215 70 L340 135"/><path d="M450 84 L450 116"/><path d="M685 70 L560 135"/><path d="M215 285 L340 210"/><path d="M450 266 L450 226"/><path d="M685 285 L560 210"/></g>
+          <path d="M450 226 L450 260" stroke="#ef6b35" stroke-width="2" stroke-dasharray="5 5"/>
+        </svg>
+        <div class="caption">Conceptual system map. It is a learning diagram, not a parts-location drawing for a specific model year.</div>
+      </div>
+      <table><thead><tr><th>System</th><th>Primary job</th><th>Think of it as</th></tr></thead><tbody>
+        <tr><td><strong>Engine</strong></td><td>Converts fuel energy into mechanical rotation.</td><td>The energy converter.</td></tr>
+        <tr><td><strong>Transmission</strong></td><td>Transfers and changes the relationship between engine and wheel speed/torque.</td><td>The power delivery system.</td></tr>
+        <tr><td><strong>Fuel + air</strong></td><td>Supplies the materials needed for combustion.</td><td>The engine's supply system.</td></tr>
+        <tr><td><strong>Electrical</strong></td><td>Supports starting, ignition, control, sensing and lighting.</td><td>The nervous and support network.</td></tr>
+        <tr><td><strong>Chassis</strong></td><td>Supports assemblies and carries forces.</td><td>The skeleton.</td></tr>
+        <tr><td><strong>Suspension + tyres</strong></td><td>Manage road contact and absorb surface irregularities.</td><td>The interface with the road.</td></tr>
+        <tr><td><strong>Brakes</strong></td><td>Convert vehicle motion into heat to slow the wheels.</td><td>The controlled stopping system.</td></tr>
+      </tbody></table>
+      <h3>2. Create your bike identity sheet</h3>
+      <p>Fill in what you know. Leave uncertain values blank; verify them later from the manual or vehicle label. This information is saved only in this browser on this device.</p>
+      <div class="formgrid">
+        <div class="field"><label for="modelYear">Model / manufacturing year</label><input id="modelYear" data-save placeholder="e.g. 2022 (verify exact year)"></div>
+        <div class="field"><label for="odo">Current odometer (km)</label><input id="odo" data-save placeholder="e.g. 18,500"></div>
+        <div class="field"><label for="manual">Owner's manual source / edition</label><input id="manual" data-save placeholder="PDF title, booklet or URL"></div>
+        <div class="field"><label for="lastService">Last known service</label><input id="lastService" data-save placeholder="Date + odometer, if known"></div>
+        <div class="field"><label for="tyres">Tyre sizes / pressure source</label><input id="tyres" data-save placeholder="Copy from tyre/manual label"></div>
+        <div class="field"><label for="oil">Engine oil specification source</label><input id="oil" data-save placeholder="Exact manual specification"></div>
+        <div class="field"><label for="brakes">Brake / ABS configuration</label><input id="brakes" data-save placeholder="Verify exact variant"></div>
+        <div class="field"><label for="knownIssues">Known symptoms / modifications</label><input id="knownIssues" data-save placeholder="Write 'none known' if applicable"></div>
+      </div>
+      <div class="callout warn"><strong>Important:</strong> Do not publish your registration number, VIN/chassis number, address or other personal identifiers in a public learning repository.</div>
+      <h3>3. Day 1 task checklist</h3>
+      <div class="checklist" data-group="day1">
+        <label class="checkrow"><input type="checkbox" data-task><span>Locate the exact owner's manual for my model year and variant.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Record the model year and current odometer reading.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Take left, right, front, rear and cockpit photos for my private notes.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Name the seven major systems without looking at the table.</span></label>
+      </div>
+      <details><summary>Knowledge check: why verify the model year?</summary><p>Parts, controls, brake/ABS configuration, cooling arrangements, specifications and service procedures can vary. A value from a similar-looking motorcycle may be wrong for yours.</p></details>
+    </section>
+
+    <section class="section day" id="day2">
+      <div class="dayhead"><div class="daynum">02</div><div><div class="kicker">Day 2 · External anatomy</div><h2>Learn the parts you can see</h2><div class="daymeta">Suggested time: 60–90 minutes · Output: annotated anatomy sheet with 25+ labels</div></div></div>
+      <p class="lead">Today you will learn the motorcycle's physical vocabulary. For every part, learn its location, job and connections.</p>
+      <div class="grid2">
+        <article class="info-card"><h3>Structure and rider support</h3><ul class="clean"><li><strong>Frame:</strong> Main load-bearing structure.</li><li><strong>Subframe:</strong> Rear support structure, where separately fitted.</li><li><strong>Fuel tank:</strong> Stores fuel.</li><li><strong>Seat:</strong> Supports rider/passenger.</li><li><strong>Foot pegs:</strong> Rider support and control interface.</li></ul></article>
+        <article class="info-card"><h3>Engine and exhaust exterior</h3><ul class="clean"><li><strong>Engine casing:</strong> Encloses/supports internal components.</li><li><strong>Cylinder/head area:</strong> Houses cylinder and combustion/valve hardware.</li><li><strong>Intake path:</strong> Routes filtered air towards the engine.</li><li><strong>Exhaust header:</strong> Carries exhaust gas away.</li><li><strong>Silencer:</strong> Reduces exhaust noise.</li></ul></article>
+        <article class="info-card"><h3>Wheels and brakes</h3><ul class="clean"><li><strong>Rim:</strong> Supports the tyre.</li><li><strong>Tyre:</strong> Contacts the road.</li><li><strong>Hub:</strong> Central wheel structure around axle interface.</li><li><strong>Disc/rotor:</strong> Rotating braking surface, if fitted.</li><li><strong>Caliper:</strong> Applies pads to a disc.</li></ul></article>
+        <article class="info-card"><h3>Electrical and lighting</h3><ul class="clean"><li><strong>Headlamp:</strong> Forward illumination.</li><li><strong>Tail lamp:</strong> Rear visibility.</li><li><strong>Indicators:</strong> Communicate turning intention.</li><li><strong>Instrument cluster:</strong> Displays operating information.</li><li><strong>Battery:</strong> Supplies/stores electrical energy.</li></ul></article>
+      </div>
+      <div class="callout"><strong>Component vs casing:</strong> An engine cover is not the crankshaft, gearbox or clutch. The external casing protects and supports internal assemblies you cannot see without dismantling.</div>
+      <h3>How to make a useful component label</h3>
+      <p>Use this three-line format in your notebook:</p>
+      <div class="formula">Part name → Job → Connects to</div>
+      <p>Example: <strong>Front brake caliper → clamps pads against disc → hydraulic hose + fork/wheel assembly.</strong></p>
+      <h3>Day 2 task checklist</h3>
+      <div class="checklist" data-group="day2">
+        <label class="checkrow"><input type="checkbox" data-task><span>Label at least 25 visible parts on my own motorcycle photos.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Group each label under the correct system.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Write the job of each component in one sentence.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify which components are hidden and need a diagram/manual.</span></label>
+      </div>
+      <details><summary>Self-test: what is the difference between a frame and a body panel?</summary><p>The frame is a structural load-bearing component. A body panel is generally a cover or styling/protection component; it should not be assumed to carry the main chassis loads.</p></details>
+    </section>
+
+    <section class="section day" id="day3">
+      <div class="dayhead"><div class="daynum">03</div><div><div class="kicker">Day 3 · Rider controls</div><h2>How your inputs reach the machine</h2><div class="daymeta">Suggested time: 60–75 minutes · Output: control-input map</div></div></div>
+      <p class="lead">A motorcycle translates your hand and foot movements into mechanical, hydraulic or electrical actions.</p>
+      <div class="diagram">
+        <svg viewBox="0 0 900 260" role="img" aria-label="Rider controls and their functional paths">
+          <g font-size="15" text-anchor="middle" font-weight="700">
+            <rect x="20" y="25" width="170" height="58" rx="11" fill="#fff0e9" stroke="#e9aa8c"/><text x="105" y="60" fill="#8c3d1c">Throttle grip</text>
+            <rect x="245" y="25" width="190" height="58" rx="11" fill="#edf3ff" stroke="#b8cbfa"/><text x="340" y="60" fill="#244d9c">Throttle mechanism</text>
+            <rect x="490" y="25" width="170" height="58" rx="11" fill="#ecfdf3" stroke="#a8dfc0"/><text x="575" y="60" fill="#176b49">Engine output</text>
+            <rect x="710" y="25" width="170" height="58" rx="11" fill="#fff7e8" stroke="#efd29c"/><text x="795" y="60" fill="#805a16">Drivetrain</text>
+            <rect x="20" y="145" width="170" height="58" rx="11" fill="#fff0e9" stroke="#e9aa8c"/><text x="105" y="180" fill="#8c3d1c">Clutch lever</text>
+            <rect x="245" y="145" width="190" height="58" rx="11" fill="#edf3ff" stroke="#b8cbfa"/><text x="340" y="180" fill="#244d9c">Clutch actuation</text>
+            <rect x="490" y="145" width="170" height="58" rx="11" fill="#ecfdf3" stroke="#a8dfc0"/><text x="575" y="180" fill="#176b49">Gearbox coupling</text>
+            <rect x="710" y="145" width="170" height="58" rx="11" fill="#fff7e8" stroke="#efd29c"/><text x="795" y="180" fill="#805a16">Wheel torque</text>
+          </g>
+          <g stroke="#ef6b35" stroke-width="2.5" fill="none"><path d="M190 54 H240"/><path d="M435 54 H485"/><path d="M660 54 H705"/><path d="M190 174 H240"/><path d="M435 174 H485"/><path d="M660 174 H705"/></g>
+          <g fill="#ef6b35"><path d="M235 49 l8 5 -8 5z"/><path d="M480 49 l8 5 -8 5z"/><path d="M700 49 l8 5 -8 5z"/><path d="M235 169 l8 5 -8 5z"/><path d="M480 169 l8 5 -8 5z"/><path d="M700 169 l8 5 -8 5z"/></g>
+        </svg>
+        <div class="caption">Simplified functional paths. Actual control hardware and actuation details must be confirmed for your exact variant.</div>
+      </div>
+      <h3>Throttle</h3>
+      <p>The throttle grip is the rider's request for engine output. Depending on the design, grip rotation is transmitted through a cable or interpreted electronically. On a fuel-injected motorcycle, throttle-body airflow and ECU fuel control work together. The throttle does <strong>not</strong> directly rotate the rear wheel: engine output passes through the clutch, gearbox and final drive.</p>
+      <h3>Clutch lever</h3>
+      <p>The clutch lets the engine be disconnected from the gearbox. At a high level, a normally engaged clutch transmits torque when the lever is released; pulling the lever disengages it or reduces torque transfer. Partial engagement allows controlled slip. Confirm whether the actuation is cable or hydraulic on the exact motorcycle.</p>
+      <h3>Gear-shift lever</h3>
+      <p>The lever operates the shift mechanism inside the gearbox. It selects a gear ratio; it does not directly set engine RPM. Engine speed and road speed are related through the selected ratio and final drive.</p>
+      <h3>Brakes and switches</h3>
+      <ul class="clean"><li><strong>Front lever:</strong> Operates the front brake system.</li><li><strong>Rear pedal:</strong> Operates the rear brake system.</li><li><strong>Switchgear:</strong> Operates electrical functions such as indicators, horn, starter and lighting.</li><li><strong>Instrument cluster:</strong> Displays speed, engine information and warning indicators, depending on variant.</li></ul>
+      <div class="callout warn"><strong>Stationary exercise only:</strong> Engine off, motorcycle stable, gently operate each control and observe what moves. Do not force a stiff control or test the bike by riding with a suspected fault.</div>
+      <div class="checklist" data-group="day3">
+        <label class="checkrow"><input type="checkbox" data-task><span>Trace throttle input to the engine at a conceptual level.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Explain clutch engaged, disengaged and slipping states.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify gear lever, front brake lever and rear brake pedal.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify main switches and warning lamps using the manual.</span></label>
+      </div>
+    </section>
+
+    <section class="section day" id="day4">
+      <div class="dayhead"><div class="daynum">04</div><div><div class="kicker">Day 4 · Chassis and wheels</div><h2>What keeps the motorcycle supported and controllable?</h2><div class="daymeta">Suggested time: 60–90 minutes · Output: chassis map + force path</div></div></div>
+      <p class="lead">The engine makes power. The chassis, suspension and tyres help the motorcycle carry loads, steer and maintain contact with the road.</p>
+      <div class="diagram">
+        <svg viewBox="0 0 900 330" role="img" aria-label="Conceptual motorcycle side profile with frame, fork, swingarm, wheels and suspension">
+          <circle cx="190" cy="230" r="76" fill="none" stroke="#27364d" stroke-width="13"/><circle cx="190" cy="230" r="12" fill="#27364d"/>
+          <circle cx="690" cy="230" r="76" fill="none" stroke="#27364d" stroke-width="13"/><circle cx="690" cy="230" r="12" fill="#27364d"/>
+          <path d="M190 230 L365 115 L500 135 L690 230 M365 115 L440 220 L190 230 M440 220 L500 135" fill="none" stroke="#ef6b35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M365 115 L310 55 L475 55 L500 135" fill="none" stroke="#344c6b" stroke-width="9" stroke-linecap="round"/>
+          <path d="M500 135 L690 230" stroke="#2463eb" stroke-width="10" stroke-linecap="round"/>
+          <path d="M500 135 L560 190" stroke="#16845b" stroke-width="8" stroke-linecap="round"/>
+          <g fill="#172033" font-size="15" font-weight="700">
+            <text x="75" y="330">Front wheel</text><text x="630" y="330">Rear wheel</text><text x="320" y="25">Frame (conceptual)</text><text x="530" y="115">Rear suspension area</text><text x="390" y="260">Swingarm</text><text x="230" y="110">Front fork</text>
+          </g>
+          <path d="M250 105 L290 130" stroke="#344c6b" stroke-width="2"/><path d="M415 30 L415 55" stroke="#344c6b" stroke-width="2"/><path d="M550 120 L570 150" stroke="#16845b" stroke-width="2"/>
+        </svg>
+        <div class="caption">Simplified layout for learning. It is not a scale drawing or a model-specific service diagram.</div>
+      </div>
+      <div class="grid2">
+        <article class="info-card"><h3>Frame</h3><p>The main structure that supports major assemblies and carries loads from the rider, engine, suspension and road inputs.</p></article>
+        <article class="info-card"><h3>Swingarm</h3><p>Supports the rear wheel assembly and pivots relative to the frame as the rear suspension moves.</p></article>
+        <article class="info-card"><h3>Front fork</h3><p>Connects the front wheel to the steering structure and allows controlled suspension movement.</p></article>
+        <article class="info-card"><h3>Rear suspension</h3><p>Supports load, absorbs bumps and controls suspension movement. Springing and damping are different jobs.</p></article>
+      </div>
+      <h3>Tyre anatomy</h3>
+      <div class="grid3">
+        <article class="info-card"><h4>Tread</h4><p>Road-contact surface; grooves help evacuate water and the compound contributes to grip.</p></article>
+        <article class="info-card"><h4>Sidewall</h4><p>Flexible structural region that supports the tyre and contributes to its behaviour.</p></article>
+        <article class="info-card"><h4>Bead</h4><p>Anchors the tyre to the wheel rim.</p></article>
+      </div>
+      <h3>Contact patch</h3>
+      <p>The contact patch is the region of tyre touching the road under load. It is not a fixed rectangle. Its shape and behaviour change with tyre construction, pressure, load and road conditions. Grip depends on the tyre-road interaction—not simply on how wide the tyre looks.</p>
+      <div class="callout good"><strong>Key distinction:</strong> A spring supports load and stores energy as it compresses. A damper controls the rate of movement and dissipates energy. A suspension system needs both functions to behave well.</div>
+      <div class="checklist" data-group="day4">
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify frame, front fork and swingarm.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify front and rear suspension components.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify tyre tread, sidewall and bead markings.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Draw a bump-force path from tyre to frame.</span></label>
+      </div>
+    </section>
+
+    <section class="section day" id="day5">
+      <div class="dayhead"><div class="daynum">05</div><div><div class="kicker">Day 5 · Applied physics</div><h2>The physics behind movement</h2><div class="daymeta">Suggested time: 75–90 minutes · Output: physics notes + worked examples</div></div></div>
+      <p class="lead">Mechanical intuition comes from understanding the forces and energy moving through the motorcycle.</p>
+      <h3>1. Force and acceleration</h3>
+      <div class="formula">F = m × a</div>
+      <p>Force is measured in newtons (N), mass in kilograms (kg), and acceleration in metres per second squared (m/s²). For the same acceleration, a greater total mass requires more net force.</p>
+      <h3>2. Torque: the turning effect</h3>
+      <div class="formula">τ = F × r</div>
+      <p>Torque is the turning effect of a force around an axis. The perpendicular distance from the axis matters. Think of using a spanner: a longer handle can give greater turning effect for the same applied force.</p>
+      <h3>3. Power: how quickly work is done</h3>
+      <div class="formula">P = τ × ω</div>
+      <p>For a rotating shaft, power equals torque multiplied by angular speed. Torque and power are related, but they are not interchangeable. A motor can produce a given torque at different rotational speeds and therefore different power.</p>
+      <h3>Try the torque and power calculator</h3>
+      <div class="calculator">
+        <div class="field"><label for="forceInput">Force (newtons)</label><input type="number" id="forceInput" min="0" value="100"></div>
+        <div class="field"><label for="radiusInput">Lever arm (metres)</label><input type="number" id="radiusInput" min="0" step="0.01" value="0.2"></div>
+        <div class="field"><label for="rpmInput">Rotational speed (RPM)</label><input type="number" id="rpmInput" min="0" value="3000"></div>
+        <div class="calc-result" id="calcResult" aria-live="polite">Torque: 20.0 N·m · Power: 6.28 kW</div>
+      </div>
+      <p class="small muted">This is a generic physics calculator, not a measurement or performance estimate for your Apache. The simple torque calculation assumes the force is perpendicular to the lever arm.</p>
+      <h3>4. Friction and traction</h3>
+      <div class="formula">Friction limit ≈ μ × N</div>
+      <p>Here, μ is a simplified friction coefficient and N is the normal force. This is a teaching model, not a complete tyre model. It helps explain why wet, dusty, oily or loose surfaces can reduce the force the tyre can transmit.</p>
+      <h3>5. Weight transfer</h3>
+      <p>During braking, load shifts towards the front; during acceleration, load shifts towards the rear. The amount depends on acceleration, centre-of-mass height and wheelbase. This changes the load on each tyre and influences available grip.</p>
+      <h3>6. Turning and lean</h3>
+      <p>A turning motorcycle leans to balance the forces associated with following a curved path. Speed, turn radius, tyre grip, geometry and rider input all matter. Learn the concepts with diagrams and formal rider training—do not use public roads as a physics experiment.</p>
+      <div class="callout"><strong>Explain it aloud:</strong> Why does braking load the front tyre? Why does a wet road reduce available grip? Why are torque and power not the same thing? If you can explain those without memorising a paragraph, the concepts are starting to click.</div>
+      <div class="checklist" data-group="day5">
+        <label class="checkrow"><input type="checkbox" data-task><span>Explain Newton's second law with a motorcycle example.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Calculate torque from a force and lever arm.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Explain the relationship between torque, RPM and power.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Explain friction, traction and weight transfer in my own words.</span></label>
+      </div>
+    </section>
+
+    <section class="section day" id="day6">
+      <div class="dayhead"><div class="daynum">06</div><div><div class="kicker">Day 6 · Tyres and final drive</div><h2>How the motorcycle connects to the road</h2><div class="daymeta">Suggested time: 60–90 minutes · Output: tyre + chain inspection notes</div></div></div>
+      <h3>Tyre pressure and condition</h3>
+      <p>Pressure affects tyre shape, handling, heat generation and wear. Use the pressure recommendation for the exact motorcycle and load condition from its manual or vehicle label. Do not copy a random value from another Apache or an online forum.</p>
+      <ul class="clean"><li>Look for uneven tread wear.</li><li>Check for cuts, cracks, bulges and embedded objects.</li><li>Inspect visible sidewall damage and deformation.</li><li>Use a suitable gauge and the manual's specified checking procedure.</li></ul>
+      <h3>Chain and sprockets (if chain-driven)</h3>
+      <div class="diagram">
+        <svg viewBox="0 0 850 220" role="img" aria-label="Simplified chain and sprocket final drive">
+          <circle cx="170" cy="105" r="55" fill="none" stroke="#344054" stroke-width="12" stroke-dasharray="7 4"/>
+          <circle cx="680" cy="105" r="85" fill="none" stroke="#344054" stroke-width="12" stroke-dasharray="7 4"/>
+          <path d="M170 50 L680 20 M170 160 L680 190" stroke="#ef6b35" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="170" cy="105" r="17" fill="#ef6b35"/><circle cx="680" cy="105" r="26" fill="#ef6b35"/>
+          <g fill="#172033" font-size="17" font-weight="700" text-anchor="middle"><text x="170" y="205">Front sprocket</text><text x="680" y="205">Rear sprocket</text><text x="425" y="92">Drive chain</text></g>
+        </svg>
+        <div class="caption">Conceptual chain-drive layout. Verify the actual final-drive arrangement on your bike.</div>
+      </div>
+      <ul class="clean"><li><strong>Front sprocket:</strong> Receives rotation from the gearbox output.</li><li><strong>Chain:</strong> Transfers rotational force to the rear sprocket.</li><li><strong>Rear sprocket:</strong> Turns the rear wheel through its hub arrangement.</li></ul>
+      <p>Sprocket tooth counts influence the final-drive ratio. A ratio change alters the relationship between engine speed and wheel speed; it is not automatically an improvement and should not be treated as a casual modification.</p>
+      <h3>Why chain slack matters</h3>
+      <div class="grid2">
+        <article class="info-card"><h4>Too tight</h4><p>Can increase loads on shafts, bearings and the drivetrain as the rear suspension moves.</p></article>
+        <article class="info-card"><h4>Too loose</h4><p>Can slap, wear excessively or potentially derail. Noise alone does not prove chain slack is the cause.</p></article>
+      </div>
+      <p>Lubrication and alignment also influence chain and sprocket life. Follow the exact manual's measurement, cleaning and lubrication procedure. This lesson is about inspection; do not adjust if the procedure or correct tools are not available.</p>
+      <div class="checklist" data-group="day6">
+        <label class="checkrow"><input type="checkbox" data-task><span>Find the tyre pressure recommendation in the exact manual/label.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Identify tyre size and sidewall markings.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Inspect visible tread and sidewalls for damage.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Read the correct chain inspection and slack procedure, if applicable.</span></label>
+      </div>
+    </section>
+
+    <section class="section day" id="day7">
+      <div class="dayhead"><div class="daynum">07</div><div><div class="kicker">Day 7 · Consolidation</div><h2>Connect the pieces and inspect safely</h2><div class="daymeta">Suggested time: 90–120 minutes · Output: system map + completed Week 1 review</div></div></div>
+      <p class="lead">Today is not about learning ten new parts. It is about proving you can connect what you have learned.</p>
+      <h3>Walk-around challenge</h3>
+      <p>Without looking at your notes, point to each component and explain its purpose:</p>
+      <div class="checklist" data-group="day7">
+        <label class="checkrow"><input type="checkbox" data-task><span>Frame and subframe (if separately fitted).</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Engine casing, intake area and exhaust.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Throttle, clutch and gear controls.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Front and rear brake controls and visible hardware.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Front fork, swingarm and rear suspension.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Front/rear wheels and tyre sections.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Chain and sprockets, if fitted.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Headlamp, indicators, horn and instrument cluster.</span></label>
+      </div>
+      <h3>Pre-ride inspection routine</h3>
+      <p>Use the exact owner's manual for the inspection procedure. This is a learning checklist, not a substitute for the manufacturer's checklist.</p>
+      <div class="checklist" data-group="inspection">
+        <label class="checkrow"><input type="checkbox" data-task><span>Tyres: pressure as specified, visible tread and sidewall condition.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Wheels: no visible damage or obvious looseness.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Brakes: normal control feel; no visible leaks or obvious damage.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Lights, indicators, horn and mirrors function.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Throttle and clutch controls move/return normally.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Chain condition checked if applicable, using the manual.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>No visible fuel/oil leaks, loose parts or critical warning.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>Side stand and any safety interlock appear to operate normally.</span></label>
+      </div>
+      <div class="callout warn"><strong>Stop-riding rule:</strong> If a tyre, brake, steering, wheel or drivetrain issue could affect safety—or if there is a fuel leak, severe vibration, grinding, a critical warning or abnormal control operation—do not continue riding to investigate. Arrange a qualified inspection.</div>
+      <h3>Week 1 deliverables</h3>
+      <ul class="clean"><li>Annotated motorcycle photo map with 25+ labels.</li><li>Seven-system interaction diagram.</li><li>Rider-control input map.</li><li>Chassis and tyre diagram.</li><li>Physics notes with torque/power examples.</li><li>Verified-versus-unknown bike fact sheet.</li><li>Pre-ride inspection checklist.</li><li>Quiz score of at least 80%.</li></ul>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Knowledge check</div><h2>Week 1 quiz</h2><p class="lead">Eight questions. Choose one answer for each. Read the explanation after submitting.</p></div><span class="badge orange">Target: 80%</span></div>
+      <form id="quizForm">
+        <div class="quiz-q" data-answer="b" data-explain="The frame is the main structural support. The swingarm pivots relative to the frame and supports the rear wheel assembly.">
+          <p>1. What is the main difference between the frame and swingarm?</p>
+          <label class="option"><input type="radio" name="q1" value="a"> They are two names for the same part.</label>
+          <label class="option"><input type="radio" name="q1" value="b"> The frame is the main structure; the swingarm supports the rear wheel and pivots.</label>
+          <label class="option"><input type="radio" name="q1" value="c"> The swingarm stores fuel.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="c" data-explain="The contact patch is the region of tyre touching the road under the current load and conditions.">
+          <p>2. What does the tyre contact patch describe?</p>
+          <label class="option"><input type="radio" name="q2" value="a"> The tyre's total outer surface.</label>
+          <label class="option"><input type="radio" name="q2" value="b"> The metal area of the wheel rim.</label>
+          <label class="option"><input type="radio" name="q2" value="c"> The region of tyre in contact with the road.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="a" data-explain="Pressure influences tyre shape, heat generation, handling and wear. Use the exact manual or vehicle label for the correct value.">
+          <p>3. Why does tyre pressure matter?</p>
+          <label class="option"><input type="radio" name="q3" value="a"> It influences tyre shape, handling, heat and wear.</label>
+          <label class="option"><input type="radio" name="q3" value="b"> It changes the engine's compression ratio.</label>
+          <label class="option"><input type="radio" name="q3" value="c"> It only affects the speedometer.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="b" data-explain="Torque is a turning effect. Power is the rate of doing work; for rotation, P = torque × angular speed.">
+          <p>4. Which statement best distinguishes torque from power?</p>
+          <label class="option"><input type="radio" name="q4" value="a"> They are exactly the same quantity.</label>
+          <label class="option"><input type="radio" name="q4" value="b"> Torque is turning effect; power is the rate of doing work.</label>
+          <label class="option"><input type="radio" name="q4" value="c"> Power is measured only in newtons.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="c" data-explain="The final drive transfers rotation from the gearbox output to the driven wheel, using the arrangement fitted to the motorcycle.">
+          <p>5. What does the final drive do?</p>
+          <label class="option"><input type="radio" name="q5" value="a"> It cools the engine oil.</label>
+          <label class="option"><input type="radio" name="q5" value="b"> It controls the headlamp.</label>
+          <label class="option"><input type="radio" name="q5" value="c"> It transfers gearbox output to the driven wheel.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="a" data-explain="Operating the clutch lever disengages or reduces torque transfer between the engine and gearbox, allowing starting, stopping and shifting.">
+          <p>6. What happens when you pull the clutch lever?</p>
+          <label class="option"><input type="radio" name="q6" value="a"> The clutch disengages or reduces torque transfer.</label>
+          <label class="option"><input type="radio" name="q6" value="b"> The rear tyre loses all pressure.</label>
+          <label class="option"><input type="radio" name="q6" value="c"> The engine's compression ratio changes.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="b" data-explain="Braking decelerates the motorcycle and shifts load towards the front due to the height of the centre of mass and the vehicle's inertia.">
+          <p>7. Why does braking transfer load towards the front?</p>
+          <label class="option"><input type="radio" name="q7" value="a"> Because the front tyre becomes larger.</label>
+          <label class="option"><input type="radio" name="q7" value="b"> Because deceleration and the centre-of-mass height create a load-transfer effect.</label>
+          <label class="option"><input type="radio" name="q7" value="c"> Because the rear suspension stops working.</label><div class="feedback"></div>
+        </div>
+        <div class="quiz-q" data-answer="c" data-explain="Safety-critical adjustments require the correct model-specific procedure, limits and tools. Guesswork can make the motorcycle unsafe.">
+          <p>8. Why should a beginner avoid adjusting safety-critical parts by guesswork?</p>
+          <label class="option"><input type="radio" name="q8" value="a"> It makes the bike heavier.</label>
+          <label class="option"><input type="radio" name="q8" value="b"> It always voids the instrument warranty.</label>
+          <label class="option"><input type="radio" name="q8" value="c"> Incorrect adjustment can compromise braking, steering or stability.</label><div class="feedback"></div>
+        </div>
+        <button class="btn primary" type="submit">Check my answers</button>
+        <button class="btn" type="button" id="clearQuiz">Clear answers</button>
+      </form>
+      <div class="score" id="quizScore" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="glossary">
+      <div class="kicker">Reference desk</div><h2>Week 1 glossary</h2>
+      <p class="lead">Use these definitions as a quick reference. The deeper understanding comes from explaining each term in your own words.</p>
+      <div class="grid2">
+        <div>
+          <details><summary>Frame</summary><p>Main structural assembly that supports the motorcycle and carries loads.</p></details>
+          <details><summary>Swingarm</summary><p>Pivoting rear-wheel support assembly connected to the frame.</p></details>
+          <details><summary>Fork</summary><p>Front suspension and steering-support assembly connecting the front wheel to the chassis.</p></details>
+          <details><summary>Contact patch</summary><p>Area of tyre touching the road under current conditions.</p></details>
+          <details><summary>Traction</summary><p>The tyre-road interaction that allows forces to be transmitted for acceleration, braking and cornering.</p></details>
+          <details><summary>Torque</summary><p>Turning effect of a force around an axis; measured in newton-metres.</p></details>
+        </div>
+        <div>
+          <details><summary>Power</summary><p>Rate of doing work or transferring energy; for a rotating shaft, torque multiplied by angular speed.</p></details>
+          <details><summary>Final drive</summary><p>Last stage that transfers gearbox output to the driven wheel.</p></details>
+          <details><summary>Preload</summary><p>Initial compression applied to a suspension spring; it changes sag/operating position, not the spring's fundamental rate.</p></details>
+          <details><summary>Damping</summary><p>Control of suspension movement speed, dissipating energy as heat.</p></details>
+          <details><summary>Weight transfer</summary><p>Change in load distribution between tyres during acceleration or braking.</p></details>
+          <details><summary>Friction</summary><p>Resistance to relative motion between surfaces; tyre grip is more complex than a simple friction formula.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="kicker">Finish line</div><h2>Week 1 completion review</h2>
+      <p class="lead">Use the checklist and progress bar to track your work. Your checkmarks and bike fact sheet are stored locally in this browser; they are not sent to GitHub.</p>
+      <div class="checklist" data-group="final">
+        <label class="checkrow"><input type="checkbox" data-task><span>I have an annotated anatomy map of my own motorcycle.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I can explain the seven major systems and how they interact.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I can trace throttle, clutch, gear and brake inputs.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I can explain frame, swingarm, fork, suspension and contact patch.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I understand force, torque, power, friction and weight transfer.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I checked tyre and chain instructions in the correct owner's manual.</span></label>
+        <label class="checkrow"><input type="checkbox" data-task><span>I completed the quiz and achieved at least 80%.</span></label>
+      </div>
+      <div class="callout good"><strong>Ready for Week 2?</strong> You are ready to move on when you can identify the major external assemblies, explain the power path at a high level and perform a safe visual inspection. Week 2 moves inside the engine: four-stroke cycle, piston, crankshaft, valves, fuel, ignition, lubrication and cooling.</div>
+    </section>
+    <footer class="footer">WrenchWise · Motorcycle Mechanics Masterclass · Week 1<br>Educational material only. Always follow the exact owner's/service manual and use a qualified technician for safety-critical work.</footer>
+  </main>
+</div>
+<script>
+(function(){
+  const STORAGE_KEY='wrenchwise-week1-v1';
+  const allTasks=Array.from(document.querySelectorAll('[data-task]'));
+  const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');
+  allTasks.forEach((el,i)=>{
+    el.dataset.key='task-'+i;
+    el.checked=!!saved[el.dataset.key];
+    const row=el.closest('.checkrow');
+    if(row) row.classList.toggle('done',el.checked);
+    el.addEventListener('change',()=>{
+      const current=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');
+      current[el.dataset.key]=el.checked;
+      localStorage.setItem(STORAGE_KEY,JSON.stringify(current));
+      if(row) row.classList.toggle('done',el.checked);
+      updateProgress();
+    });
+  });
+  function updateProgress(){
+    const done=allTasks.filter(x=>x.checked).length;
+    const pct=Math.round(done/allTasks.length*100);
+    document.getElementById('progressText').textContent=pct+'%';
+    document.getElementById('progressFill').style.width=pct+'%';
+    document.getElementById('taskCount').textContent=done+' of '+allTasks.length+' tasks complete';
+  }
+  updateProgress();
+
+  document.querySelectorAll('[data-save]').forEach(el=>{
+    const key='wrenchwise-bike-'+el.id;
+    el.value=localStorage.getItem(key)||'';
+    el.addEventListener('input',()=>localStorage.setItem(key,el.value));
+  });
+
+  document.getElementById('resetBtn').addEventListener('click',()=>{
+    if(!confirm('Reset all Week 1 checkmarks and the bike fact sheet saved in this browser?')) return;
+    localStorage.removeItem(STORAGE_KEY);
+    document.querySelectorAll('[data-save]').forEach(el=>{localStorage.removeItem('wrenchwise-bike-'+el.id);el.value='';});
+    allTasks.forEach(el=>{el.checked=false;const row=el.closest('.checkrow');if(row)row.classList.remove('done');});
+    updateProgress();
+    document.getElementById('quizForm').reset();
+    document.querySelectorAll('.feedback').forEach(el=>el.textContent='');
+    document.getElementById('quizScore').style.display='none';
+  });
+  document.getElementById('printBtn').addEventListener('click',()=>window.print());
+
+  const force=document.getElementById('forceInput');
+  const radius=document.getElementById('radiusInput');
+  const rpm=document.getElementById('rpmInput');
+  function calculate(){
+    const f=Number(force.value),r=Number(radius.value),n=Number(rpm.value);
+    if(!Number.isFinite(f)||!Number.isFinite(r)||!Number.isFinite(n)||f<0||r<0||n<0){
+      document.getElementById('calcResult').textContent='Enter non-negative numeric values.';
+      return;
+    }
+    const torque=f*r;
+    const omega=n*2*Math.PI/60;
+    const power=torque*omega/1000;
+    document.getElementById('calcResult').textContent='Torque: '+torque.toFixed(2)+' N·m · Power at this angular speed: '+power.toFixed(2)+' kW';
+  }
+  [force,radius,rpm].forEach(el=>el.addEventListener('input',calculate));
+  calculate();
+
+  document.getElementById('quizForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const questions=Array.from(document.querySelectorAll('.quiz-q'));
+    let score=0,answered=0;
+    questions.forEach(q=>{
+      const selected=q.querySelector('input:checked');
+      const feedback=q.querySelector('.feedback');
+      feedback.className='feedback';
+      if(!selected){feedback.textContent='Not answered. '+q.dataset.explain;return;}
+      answered++;
+      if(selected.value===q.dataset.answer){score++;feedback.textContent='Correct. '+q.dataset.explain;feedback.classList.add('correct');}
+      else{feedback.textContent='Not quite. '+q.dataset.explain;feedback.classList.add('incorrect');}
+    });
+    const pct=Math.round(score/questions.length*100);
+    const box=document.getElementById('quizScore');
+    box.style.display='block';
+    box.innerHTML='<strong>Your score: '+score+'/'+questions.length+' ('+pct+'%)</strong><br>'+ (pct>=80?'Great work — you have reached the Week 1 target.':'Review the explanations and try again. Aim for 80% or higher.')+'<br><span class="small">Answered: '+answered+' of '+questions.length+'</span>';
+  });
+  document.getElementById('clearQuiz').addEventListener('click',()=>{
+    document.getElementById('quizForm').reset();
+    document.querySelectorAll('.feedback').forEach(el=>{el.textContent='';el.className='feedback';});
+    document.getElementById('quizScore').style.display='none';
+  });
+
+  const navLinks=Array.from(document.querySelectorAll('.sidebar a[href^="#"]'));
+  const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));
+        }
+      });
+    },{rootMargin:'-25% 0px -65% 0px'});
+    sections.forEach(s=>observer.observe(s));
+  }
+})();
+</script>
+</body>
+</html>
