@@ -154,7 +154,7 @@ If the exact variant differs, follow its actual configuration.
 
 | Day | Focus | Study and output |
 |---|---|---|
-| 1 | Bike baseline | Confirm model year/variant and odometer. Find the owner's manual. Photograph the bike from both sides and create a fact sheet. List unknown specifications. |
+| 1 | Bike baseline | Complete the expanded [Day 1 bike identity workshop](week-1.html#day1): confirm model year/variant and odometer, select the matching TVS manual, photograph the bike safely, create a private bike passport and list unknown specifications. Use the [Week 1 reference library](week-1.html#references) for the supporting videos and articles. |
 | 2 | External anatomy | Label at least 25 visible parts on your own photos. Write one sentence on the function of each. |
 | 3 | Rider controls | With the engine off and bike stable, operate each control and trace what moves. Sketch throttle, clutch, gearshift and brake input paths. |
 | 4 | Chassis and wheels | Identify frame, fork, swingarm, wheels, tyres and visible bearings/seals. Draw the front and rear load paths. |
